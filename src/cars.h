@@ -1,0 +1,26 @@
+/* a few models; names and hashes from XeMo's list, via firmanjml/gta6-web-menu defs/vehicle_spawner.json */
+/* ahead: metres in front of you, lift: metres above you (big things need more of both) */
+static const struct { const char *name; uint64_t hash; float ahead, lift; } CARS[] = {
+    {"'19 Bravado Buffalo", 0x006FB8715D528CAEull, 6, 0.5f},
+    {"Bravado Banshee", 0x4892BE1F9E76DE37ull, 6, 0.5f},
+    {"Vapid Dominator", 0x01A1AE9AB2380F78ull, 6, 0.5f},
+    {"Emperor Sultan", 0x17E47FD641C94862ull, 6, 0.5f},
+    {"Grotti Itali RSX", 0xFC18EF4CCE88602Dull, 6, 0.5f},
+    {"Pfister Comet S2", 0xF061C09618DF81F2ull, 6, 0.5f},
+    {"Bravado Gauntlet Hellfire", 0x1E4C5B339626C217ull, 6, 0.5f},
+    {"'96 Pegassi Infernus", 0x541613F9417C82BAull, 6, 0.5f},
+    {"Maibatsu Sanchez", 0x10D323D555AC74DBull, 6, 0.5f},
+    {"Declasse Ambulance", 0x3B0670BEA7102573ull, 6, 0.5f},
+    {"MTL Pumper", 0x9F174535F0776A5Bull, 6, 0.5f},
+    {"Heli: Maverick", 0x7261F9EAA39B720Eull, 14, 1.5f},
+    {"Heli: Buzzard", 0x964E35F77D2E6F77ull, 14, 1.5f},
+    {"Heli: Valkyrie", 0x8BE72B3190F3264Eull, 15, 1.5f},
+    {"Heli: Cargobob", 0x27169B29EB40B641ull, 20, 2.5f},
+    {"Plane: Mammatus", 0x67A1CBFE0ADDFD54ull, 14, 1.5f},
+    {"Plane: Duster", 0xA44599A225B944EEull, 14, 1.5f},
+    {"Plane: Shamal jet", 0xA12D0ADFB58E0BC1ull, 22, 2.0f},
+    {"Plane: LAZER fighter", 0x6C0088BE0B1440A1ull, 18, 2.0f},
+    {"Rhino Tank", 0x833F7939ECB6A4E3ull, 10, 1.0f},
+    {"Vapid Marshall", 0x218ED6596DF2B209ull, 10, 1.0f},
+    {"Dump truck", 0x14A504B2366C4081ull, 12, 1.0f},
+};

@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.o
+src/ped_cave.bin
+src/ped_cave.elf
+src/test_cave
+eboot.bin
+page.html
+test_spot.txt
+test
+src/peds.h
+miami-menu.elf

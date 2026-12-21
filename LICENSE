@@ -1,0 +1,25 @@
+Miami-Menu
+Copyright (c) 2026 cippy-9
+
+The spawn sequence, the weapon grant and the call stub idea come from GTA VI Web Menu
+(https://github.com/firmanjml/gta6-web-menu), which builds on GTA VI Live Mods
+by 0x6162 (https://github.com/0xOthmanGTA/GTA6-Live-Mods) and Basic Menu by
+XeMo (https://github.com/insertwhatever/basic-menu-src,
+https://github.com/OnlyMoisties/basic-menu-src). The process access code comes
+from VI-Patch by ZiZc3 (https://github.com/ZiZc3/VI-Patch). The way the player
+model is changed, and the list of models, come from OpenLeonidaLoader by bizkut
+(https://github.com/bizkut/OpenLeonidaLoader).
+
+This project is released under the same terms as GTA VI Web Menu:
+
+You are free to use, change, and build on this code. In return:
+
+1. Give credit, and link the projects named above in your README.
+2. Keep it public. Projects built on this code must stay open source in a
+   public repository.
+3. Do not sell it, or anything built on it, and do not lock it behind a paywall
+   or a key.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. USE IT AT YOUR
+OWN RISK, IN STORY MODE ONLY. This project is not affiliated with or endorsed by
+Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.
