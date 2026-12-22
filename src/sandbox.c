@@ -1,4 +1,4 @@
-/* Miami-Menu: phone-controlled sandbox for GTA VI 01.003.001 (PPSA01547). Send it while the game is running with a save loaded.
+/* Miami-Menu: phone-controlled sandbox for GTA VI 01.003.001 (PPSA01547 or PPSA38500, same executable). Send it while the game is running with a save loaded.
    Phone: http://<console ip>:8890 (same network, no PIN): god mode, never wanted, super jump / punch / run, skydive, superman fly,
    player model, teleport and places, weapons, your car, cars around you, chaos, and the vehicle spawner.
    Controller: L3 + D-pad Up spawns the chosen vehicle, L3 + D-pad Down picks the next, L3 + L2 + D-pad Up teleports to the waypoint,
@@ -23,7 +23,6 @@
 #include "veh_addr.h"
 #include "veh_cave.h"
 #include "cars.h"
-#define TITLE "PPSA01547"
 typedef struct { char pad[45]; char msg[3075]; } notify_t;
 int sceKernelSendNotificationRequest(int, notify_t *, size_t, int);
 int sceKernelGetAppInfo(pid_t pid, void *info);

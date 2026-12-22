@@ -13,6 +13,9 @@ static int title_of(pid_t pid, char out[16]) {
     }
     return -1;
 }
+/* GTA VI 01.003.001 runs under two Title IDs with the same executable. The code-byte check each payload does
+   before it writes anything decides whether a running game is really that version. */
+static int is_gta_title(const char *t) { return !strcmp(t, "PPSA01547") || !strcmp(t, "PPSA38500"); }
 static pid_t find_gta(void) {
     int mib[4] = {CTL_KERN, KERN_PROC, KERN_PROC_PROC, 0};
     size_t sz = 0; uint8_t *buf, *p; pid_t found = -1; char tid[16];
@@ -23,7 +26,7 @@ static pid_t find_gta(void) {
         if (ki->ki_structsize <= 0) break;
         p += ki->ki_structsize;
         if (ki->ki_pid <= 0 || strncmp(ki->ki_comm, "eboot.bin", 9)) continue;
-        if (!title_of(ki->ki_pid, tid) && !strcmp(tid, TITLE)) { found = ki->ki_pid; break; }
+        if (!title_of(ki->ki_pid, tid) && is_gta_title(tid)) { found = ki->ki_pid; break; }
     }
     free(buf);
     return found;

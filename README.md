@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A sandbox you control from your phone: vehicles, weapons, teleports, flying and chaos.</strong><br>
-  A PS5 payload for Miami story mode &middot; <code>PPSA01547 01.003.001</code>
+  A PS5 payload for Miami story mode &middot; <code>PPSA01547</code> or <code>PPSA38500</code>, <code>01.003.001</code>
 </p>
 
 ---
@@ -88,7 +88,7 @@ It runs next to [vi-lite](https://github.com/cippy-9/Miami-Patch). It **cannot r
 
 ## Tested
 
-PS5 firmware 13.60, game 01.003.001 (`PPSA01547`), with vi-lite loaded: each feature above was tried on the console. The optional Player model was also tried with several people and animals (a horse, a chimpanzee, a tiger, bears), with Restore.
+PS5 firmware 13.60, game 01.003.001 (`PPSA01547`), with vi-lite loaded: each feature above was tried on the console. It also attaches to the `PPSA38500` Title ID of 01.003.001, which has the same executable, and I confirmed that too. The optional Player model was also tried with several people and animals (a horse, a chimpanzee, a tiger, bears), with Restore.
 
 Other game versions are not supported: the payload compares the game code first and changes nothing if it differs.
 
