@@ -32,7 +32,7 @@ The menu is a web page. Every section folds shut, and the phone remembers which 
 
 There is also a **Player model** section that turns you into other people and animals from the game: 13 people, 12 story characters, 13 animals, and a box for any model by name or hex hash, with a **Restore original player** button. It needs a list of the game's models, which is **not** in this repository, so the released `miami-menu.elf` does not have it. If you want it, you can make the list yourself (see Build) and build your own ELF: the section then appears on the page.
 
-It makes a new person beside you, dressed, and switches to them the way [Miami-BodySwap](https://github.com/cippy-9/Miami-BodySwap) does. The game is asked to remove the person you were when you move on or press Restore. Your story character waits where you left them, held in place and unhurt, and **Restore original player** puts you back in them.
+It makes a new person beside you, dressed, and switches to them the way [Miami-BodySwap](https://github.com/MochiKernel/Miami-BodySwap) does. The game is asked to remove the person you were when you move on or press Restore. Your story character waits where you left them, held in place and unhurt, and **Restore original player** puts you back in them.
 
 - Jason and Lucia are refused: a second copy of a main character is not safe.
 - Birds are refused: a seagull crashed the game, and their bodies work differently.
@@ -73,7 +73,7 @@ PS5=<console ip> python3 -I send.py
 
 `python3 -I send.py log` (with `PS5` set) prints the log, `/data/vi-lite/sandbox.log` on the console. Each step is written before it runs, so after a crash the last line shows where it stopped.
 
-It runs next to [vi-lite](https://github.com/cippy-9/Miami-Patch). It **cannot run in the same game session as Miami-BodySwap**: both use the same spot in the game's code.
+It runs next to [vi-lite](https://github.com/MochiKernel/Miami-Patch). It **cannot run in the same game session as Miami-BodySwap**: both use the same spot in the game's code.
 
 ## Known problems
 
